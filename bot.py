@@ -21,11 +21,11 @@ logging.basicConfig(level=logging.INFO)
 bot = Bot(token=BOT_TOKEN)
 dp = Dispatcher()
 
-main_kb = ReplyKeyboardMarkup(
+first_kb = ReplyKeyboardMarkup(
     keyboard=[[KeyboardButton(text="🔍 Найти выгодную DDR4")]],
     resize_keyboard=True
 )
-main_kb = ReplyKeyboardMarkup(
+second_kb = ReplyKeyboardMarkup(
     keyboard=[[KeyboardButton(text="🔍 Найти выгодную DDR5")]],
     resize_keyboard=True
 )
@@ -174,7 +174,7 @@ async def cmd_start(message: Message):
     await message.answer(
         "Привет! Я помогу найти самую выгодную оперативную память DDR4 по цене за гигабайт в каталоге Onliner.by.\n\n"
         "Нажми на кнопку ниже, чтобы начать сканирование 👇",
-        reply_markup=main_kb
+        reply_markup=first_kb+second_kb
     )
 
 
