@@ -84,7 +84,7 @@ def scan_ddr5_ram(pages_to_scan: int = 100) -> list[dict]:
 
     for page in range(1, pages_to_scan + 1):
         params = {
-            f"dramkit{chr(91)}0{chr(93)}": "ddr4dimm",
+            f"dramkit{chr(91)}0{chr(93)}": "ddr5dimm",
             "dramkit[operation]": "union",
             "order": "price:asc",
             "page": page,
