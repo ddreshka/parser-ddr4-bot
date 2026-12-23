@@ -25,6 +25,10 @@ main_kb = ReplyKeyboardMarkup(
     keyboard=[[KeyboardButton(text="🔍 Найти выгодную DDR4")]],
     resize_keyboard=True
 )
+main_kb = ReplyKeyboardMarkup(
+    keyboard=[[KeyboardButton(text="🔍 Найти выгодную DDR5")]],
+    resize_keyboard=True
+)
 
 
 def get_gb(text: str) -> int | None:
